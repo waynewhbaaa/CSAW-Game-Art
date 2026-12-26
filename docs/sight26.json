@@ -1,0 +1,59 @@
+{
+  "CSAW_26.blend": {
+    "frames_with_overlap": 148,
+    "inbetweens_with_overlap": 440,
+    "authored_camera_rays": 95729,
+    "unblocked_in_cuts": 0,
+    "probe_frame": 258,
+    "probe_directions": 256,
+    "unblocked_probe_rays": 60,
+    "angles_for_visual_review": [
+      64,
+      85,
+      98,
+      119,
+      132,
+      140,
+      153,
+      187
+    ]
+  },
+  "CSAW_26.glb": {
+    "frames_with_overlap": 148,
+    "inbetweens_with_overlap": 440,
+    "authored_camera_rays": 96167,
+    "unblocked_in_cuts": 0,
+    "probe_frame": 258,
+    "probe_directions": 256,
+    "unblocked_probe_rays": 55,
+    "angles_for_visual_review": [
+      64,
+      85,
+      98,
+      119,
+      132,
+      140,
+      153,
+      187
+    ]
+  },
+  "CSAW_26_Lite.glb": {
+    "frames_with_overlap": 148,
+    "inbetweens_with_overlap": 440,
+    "authored_camera_rays": 68065,
+    "unblocked_in_cuts": 0,
+    "probe_frame": 258,
+    "probe_directions": 256,
+    "unblocked_probe_rays": 55,
+    "angles_for_visual_review": [
+      64,
+      85,
+      98,
+      119,
+      132,
+      140,
+      153,
+      187
+    ]
+  }
+}

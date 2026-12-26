@@ -1,0 +1,191 @@
+{
+  "blender": "5.3.1",
+  "objects": 839,
+  "unchanged_base_meshes": 667,
+  "unchanged_text": 48,
+  "unchanged_bezier_points": 12,
+  "adjusted_local_transforms": [
+    "06A • 01  Joint shadow",
+    "06A • 11  Tiny side ring",
+    "06A • 12  Tiny side mark"
+  ],
+  "changed_material_slots": [
+    "06A • 01  Joint shadow",
+    "06A • 02  Shared mounting plate",
+    "06A • 03  Foot shadow",
+    "06A • 05  Blended heel",
+    "06A • 06  Rounded fairing",
+    "06A • 07  Collar shadow",
+    "06A • 08  Rim return",
+    "06A • 09  Narrow collar",
+    "06A • 10  Short stem",
+    "06A • 11  Tiny side ring",
+    "06A • 12  Tiny side mark",
+    "06A • 13  Domed concentric cap",
+    "06A • 14  Groove shade",
+    "06A • 15  Groove shade",
+    "06A • 16  Cap centre",
+    "06A • 17  Stem band",
+    "07F • 01  Swept triangular fin",
+    "07F • 02  Shaded return",
+    "07F • 03  Painted rim",
+    "07F • 04  Painted mark"
+  ],
+  "packed_png": [
+    "AssistColor.png",
+    "AssistFinish.png",
+    "AssistNormal.png",
+    "CarbonColor.png",
+    "CarbonFinish.png",
+    "CarbonNormal.png",
+    "CoatColor.png",
+    "CoatFinish.png",
+    "CoatNormal.png",
+    "ContourColor.png",
+    "ContourFinish.png",
+    "ContourNormal.png",
+    "Graphite.png",
+    "GripColor.png",
+    "GripNormal.png",
+    "GripRoughness.png",
+    "PatinaColor.png",
+    "PatinaFinish.png",
+    "PatinaNormal.png",
+    "Peen.png",
+    "ReliefColor.png",
+    "ReliefFinish.png",
+    "ReliefNormal.png",
+    "SandColor.png",
+    "SandFinish.png",
+    "SandNormal.png",
+    "Satin.png",
+    "SlateColor.png",
+    "SlateFinish.png",
+    "SlateNormal.png",
+    "StampColor.png",
+    "StampFinish.png",
+    "StampNormal.png",
+    "TouchColor.png",
+    "TouchFinish.png",
+    "TouchNormal.png",
+    "WindowColor.png",
+    "WindowFinish.png",
+    "WindowNormal.png"
+  ],
+  "modules": 22,
+  "cuts": 13,
+  "frames": 552,
+  "max_matrix_error": 0.0,
+  "reimport": {
+    "CSAW_25.glb": {
+      "unchanged_meshes": 21,
+      "unchanged_primitives": 194,
+      "retained_triangles_in_split_primitives": 16884,
+      "retextured_primitives": 12,
+      "checked_pieces": 20,
+      "v24_triangles": 25672,
+      "checked_triangles": 26660,
+      "zero_area": 0,
+      "v24_opposed_mean_normals": 0,
+      "opposed_mean_normals": 0,
+      "nonmanifold_edges": 0,
+      "self_intersections": 0,
+      "cross_chart_triangles": 0,
+      "detail": {
+        "round_parts": 10,
+        "profile_steps": 103,
+        "stud_samples_per_layer": 2200,
+        "backing_samples": 3131
+      },
+      "v24_contact_frames": {
+        "11_Charging handle": 0,
+        "13_Dust cover": 0,
+        "20_Port highlight": 0,
+        "21_Ejected prop": 0
+      },
+      "contact_frames": {
+        "11_Charging handle": 0,
+        "13_Dust cover": 0,
+        "20_Port highlight": 0,
+        "21_Ejected prop": 0
+      },
+      "triangles": 779418,
+      "first_frame": 0,
+      "last_frame": 551,
+      "max_matrix_error": 4.76837158203125e-07,
+      "compact": {
+        "vertices_checked": 41729,
+        "weights": [
+          0,
+          0.5,
+          1
+        ],
+        "max_position_error": 1.1920928955078125e-07
+      },
+      "subframes": {
+        "samples": 1653,
+        "contact_frames": {
+          "11_Charging handle": 0,
+          "13_Dust cover": 0,
+          "20_Port highlight": 0,
+          "21_Ejected prop": 0
+        }
+      }
+    },
+    "CSAW_25_Lite.glb": {
+      "unchanged_meshes": 21,
+      "unchanged_primitives": 194,
+      "retained_triangles_in_split_primitives": 9696,
+      "retextured_primitives": 12,
+      "checked_pieces": 20,
+      "v24_triangles": 25672,
+      "checked_triangles": 14764,
+      "zero_area": 0,
+      "v24_opposed_mean_normals": 0,
+      "opposed_mean_normals": 0,
+      "nonmanifold_edges": 0,
+      "self_intersections": 0,
+      "cross_chart_triangles": 0,
+      "detail": {
+        "round_parts": 10,
+        "profile_steps": 103,
+        "stud_samples_per_layer": 2200,
+        "backing_samples": 3131
+      },
+      "v24_contact_frames": {
+        "11_Charging handle": 0,
+        "13_Dust cover": 0,
+        "20_Port highlight": 0,
+        "21_Ejected prop": 0
+      },
+      "contact_frames": {
+        "11_Charging handle": 0,
+        "13_Dust cover": 0,
+        "20_Port highlight": 0,
+        "21_Ejected prop": 0
+      },
+      "triangles": 376669,
+      "first_frame": 0,
+      "last_frame": 551,
+      "max_matrix_error": 4.76837158203125e-07,
+      "compact": {
+        "vertices_checked": 21459,
+        "weights": [
+          0,
+          0.5,
+          1
+        ],
+        "max_position_error": 1.1920928955078125e-07
+      },
+      "subframes": {
+        "samples": 1653,
+        "contact_frames": {
+          "11_Charging handle": 0,
+          "13_Dust cover": 0,
+          "20_Port highlight": 0,
+          "21_Ejected prop": 0
+        }
+      }
+    }
+  }
+}

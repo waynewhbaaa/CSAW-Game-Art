@@ -1,0 +1,225 @@
+* { box-sizing: border-box }
+body { margin: 0; background: #f6f7f4; color: #19352e; font: 15px/1.45 "Noto Sans CJK SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif }
+::selection { background: #104d3c; color: white }
+main { width: min(1480px,94%); margin: auto }
+header, nav, footer, .links { display: flex; align-items: center; gap: 10px }
+header { border-bottom: 1px solid #ccd5ce; padding: 20px 0 18px }
+header b { font: 800 19px/20px system-ui,sans-serif; letter-spacing: .045em; padding-right: 12px; border-right: 1px solid #bac9c4 }
+h1 { font-size: 20px; margin: 0; letter-spacing: .02em }
+a { color: inherit; text-underline-offset: 4px; text-decoration-color: #83998e }
+a:hover { text-decoration-color: currentColor }
+header a, nav small, .links { margin-left: auto }
+nav { padding: 14px 0 }
+small, footer { color: #425f54; font-size: 13px }
+button { border: 0; padding: 10px 16px; font: inherit; font-size: 14px; line-height: 20px; font-weight: 600; color: inherit; background: #e5eae6; border-radius: 7px; cursor: pointer }
+button:hover { background: #d7e1db }
+button[aria-pressed=true] { background: #104d3c; color: white }
+.metal nav { gap: 18px }
+.metal nav div { display: flex; gap: 5px }
+.metal [data-subject] { font-size: 15px; padding-inline: 12px; background: transparent; border-radius: 0; border-bottom: 2px solid transparent }
+.metal [data-subject]:hover { border-color: #8da098 }
+.metal [data-subject][aria-pressed=true] { color: #104d3c; border-color: currentColor }
+.metal nav div + div { border-left: 1px solid #ccd5ce; padding-left: 18px }
+:focus-visible, #stage:has(input:focus-visible) { outline: 3px solid #bd5426; outline-offset: 3px }
+#stage { --split: 50%; position: relative; height: clamp(330px,calc(100svh - 228px),850px); overflow: hidden; border-radius: 12px; user-select: none }
+figure, img, input { position: absolute; inset: 0; margin: 0; width: 100%; height: 100% }
+figure { overflow: hidden; background: #e2e6e3 }
+img { object-fit: contain }
+.macro img { object-fit: cover; object-position: 50% 30% }
+#left { clip-path: inset(0 calc(100% - var(--split)) 0 0) }
+#right { clip-path: inset(0 0 0 var(--split)) }
+figcaption { position: absolute; top: 14px; padding: 7px 12px; border-radius: 6px; color: white; font-weight: 600; font-variant-numeric: tabular-nums }
+#left figcaption { left: 14px; background: #1e312f }
+#right figcaption { right: 14px; background: #0d5946 }
+#divider { position: absolute; left: var(--split); top: 0; bottom: 0; width: 2px; background: white; transform: translateX(-50%) }
+#divider svg { position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); width: 42px; height: 42px; color: #104d3c }
+input { appearance: none; opacity: 0; cursor: ew-resize; touch-action: pan-y }
+input::-webkit-slider-thumb { appearance: none; width: 1px; height: 44px }
+input::-moz-range-thumb { width: 1px; height: 44px; border: 0 }
+#stage.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 3px }
+#stage.pair figure { position: relative; clip-path: none }
+.pair #divider, .pair input { display: none }
+.pair img { object-fit: contain }
+.pair.macro img { object-fit: cover }
+.wide #stage.pair { max-height: 36vw }
+.wide #stage:not(.pair) { margin: auto; max-width: max(545px,calc((100svh - 228px) * 1.65)) }
+@media (min-width: 721px) and (min-height: 521px) {
+  .wide main { max-width: clamp(800px,calc((100svh - 228px) * 1.65),1402px) }
+  .wide #stage.pair { height: auto; aspect-ratio: 2.8 }
+  .metal main:has(#stage.pair) { max-width: min(1480px, max(760px, calc((100svh - 228px) * 3.1))) }
+  .metal #stage.pair { aspect-ratio: 3.1 }
+}
+#error { text-align: center; color: #91370e }
+footer { gap: 16px; padding: 15px 0 18px }
+footer button { color: #104d3c; min-width: 96px }
+.links { gap: 20px; color: #104d3c }
+@media (max-width: 720px) {
+  header { padding: 14px 0; gap: 8px }
+  h1, header b { font-size: 16px }
+  header a { font-size: 13px }
+  nav { gap: 5px; padding: 10px 0 }
+  nav small { display: none }
+  button { padding: 10px; font-size: 13px; font-weight: 600 }
+  #stage { height: clamp(290px,calc(100svh - 212px),136vw) }
+  figcaption { top: 9px; padding: 5px 8px; font-size: 12px }
+  #left figcaption { left: 9px }
+  #right figcaption { right: 9px }
+  #divider svg { width: 36px; height: 36px }
+  #stage.pair { grid-template-columns: 1fr; grid-template-rows: 1fr 1fr; height: clamp(450px,calc(100svh - 218px),170vw) }
+  .wide #stage { height: clamp(260px,74vw,480px) }
+  .wide #stage.pair { height: clamp(470px,140vw,900px); max-height: none }
+  footer { flex-wrap: wrap; padding-top: 11px; gap: 12px }
+  #hint { order: 1; width: 100% }
+}
+@media (max-height: 520px) and (orientation: landscape) {
+  header, small { display: none }
+  nav, footer { padding: 6px 0 }
+  #stage, #stage.pair, .wide #stage, .wide #stage.pair { height: max(180px,calc(100svh - 110px)) }
+  .wide #stage:not(.pair) { max-width: max(297px,calc((100svh - 110px) * 1.65)) }
+  #stage.pair { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr }
+  #hint { display: none }
+}
+@media (max-width: 900px) {
+  .metal nav small { display: none }
+}
+@media (max-width: 720px) {
+  .metal nav { gap: 9px }
+  .metal nav div + div { padding-left: 9px }
+  .metal [data-subject] { font-size: 14px; padding-inline: 9px }
+}
+@media (max-width: 720px) and (orientation: portrait) {
+  .metal #stage.pair { height: clamp(368px,calc(100svh - 220px),136vw) }
+}
+@media (max-width: 570px) {
+  .metal nav { display: grid; grid-template-columns: 1fr; gap: 8px; padding-top: 4px }
+  .metal nav div + div { border: none; padding-left: 0 }
+  .metal nav button { flex: 1 0 auto; padding-inline: 7px }
+}
+@media (max-width: 570px) and (orientation: portrait) {
+  .metal #stage.pair { height: clamp(368px,calc(100svh - 259px),136vw) }
+}
+@media (max-width: 570px) and (orientation: landscape) {
+  .metal #stage, .metal #stage.pair { height: max(156px,calc(100svh - 158px)) }
+}
+
+/* Preserve the height of portrait closeups alongside wider views. */
+@media (min-width: 721px) and (min-height: 521px) {
+  .stock main { max-width: clamp(840px,calc((100svh - 228px) * 1.375),1170px) }
+  .stock #stage.pair { aspect-ratio: 2.75; max-height: none }
+  .stock main:has(#stage.pair.tall) { max-width: clamp(840px,calc((100svh - 228px) * 1.5),1275px) }
+  :is(.stock, .switches) #stage.pair.tall { aspect-ratio: auto; height: clamp(330px,calc(100svh - 228px),850px) }
+  :is(.stock, .switches) #stage.tall:not(.pair) { max-width: clamp(400px,calc(100svh - 228px),850px) }
+}
+@media (max-width: 980px) {
+  .stock nav small { display: none }
+}
+@media (max-width: 720px) and (orientation: portrait) {
+  .stock #stage:not(.tall) img, :is(.optic, .front, .controls, .switches) #stage img { top: 22px; height: calc(100% - 22px) }
+  :is(.stock, .switches) #stage.tall { height: clamp(320px,calc(100svh - 258px),148vw) }
+  :is(.stock, .switches) #stage.tall.pair { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr; height: min(84vw,calc(100svh - 220px)) }
+}
+@media (max-width: 640px) {
+  .stock [data-shot=glb] span { display: none }
+}
+@media (max-width: 360px) {
+  .stock nav button, :is(.optic, .front, .controls, .switches) nav button { padding-inline: 5px }
+  .stock figcaption, :is(.optic, .front, .controls, .switches) figcaption { font-size: 11px; padding: 4px 6px }
+}
+
+/* Keep two 4:3 closeups or two wide silhouettes at their native proportions. */
+@media (min-width: 721px) and (min-height: 521px) {
+  :is(.optic, .front, .controls, .switches) main { max-width: clamp(880px,calc((100svh - 228px) * 1.55),1320px) }
+  :is(.optic, .front, .controls, .switches) #stage.pair { aspect-ratio: 2.67; max-height: none }
+  .switches #stage.pair.tall { max-width: clamp(500px,calc((100svh - 228px) * 1.52),1292px); max-height: 69vw; margin: auto }
+  .optic main:has([data-subject=can][aria-pressed=true]) #stage.pair { aspect-ratio: 3.55 }
+  .front main:has(:is([data-subject=brace], [data-subject=lead])[aria-pressed=true]) #stage.pair,
+  .switches main:has([data-subject=selector][aria-pressed=true]) #stage.pair,
+  .controls main:has(:is([data-subject=blade], [data-subject=handle], [data-subject=lever], [data-subject=guard], [data-subject=legend], [data-subject=bank], [data-subject=port], [data-subject=inner], [data-subject=lid], [data-wide])[aria-pressed=true]) #stage.pair { aspect-ratio: 3.5 }
+}
+@media (min-width: 721px) and (max-width: 1024px) and (orientation: portrait) {
+  .controls #stage.pair, .switches #stage.pair:not(.tall) { grid-template-columns: 1fr; grid-template-rows: 1fr 1fr; width: 100%; height: calc(100svh - 228px) }
+}
+/* On short desktop windows the usable width also depends on the preview height. */
+:is(.switches, .contour, .stamp, .window, .assist) main { container-type: inline-size }
+@container (max-width: 930px) {
+  :is(.switches, .contour, .stamp, .window, .assist) nav small { display: none }
+}
+@media (max-width: 1020px) {
+  :is(.optic, .front, .controls) nav small { display: none }
+}
+@media (max-width: 780px) {
+  :is(.optic, .front, .controls, .switches) [data-shot=glb] span { display: none }
+}
+@media (max-height: 520px) and (orientation: landscape) {
+  :is(.front, .controls, .switches) figcaption { top: 6px; padding: 4px 7px; font-size: 11px }
+  :is(.front, .controls, .switches) #stage img { top: 30px; height: calc(100% - 30px) }
+}
+
+/* Whole-model review. The same camera format is used for all views of a module. */
+.ensemble .picker { flex: 0 0 auto }
+.ensemble .picker button { display: grid; place-items: center; min-width: 40px; padding: 0 }
+.ensemble select {
+  width: 196px; height: 40px; color: #104d3c; background: #f6f7f4;
+  border: 1px solid #9fb3a8; border-radius: 7px; padding: 0 9px;
+  font: inherit; font-weight: 600; font-variant-numeric: tabular-nums; cursor: pointer;
+}
+.ensemble select:hover { border-color: #104d3c }
+.ensemble #match { display: block; font-variant-numeric: tabular-nums; white-space: nowrap }
+.ensemble #stage { --aspect: 1.75; --view: clamp(330px, calc(100svh - 220px), 900px); margin: auto }
+.ensemble #stage[data-format=P] { --aspect: 2.2 }
+.ensemble #stage[data-format=S] { --aspect: 1.33333 }
+.ensemble #stage[data-format=T] { --aspect: .75581 }
+.ensemble #stage[data-format=G] { --aspect: .9 }
+@media (min-width: 721px) and (min-height: 521px) {
+  .ensemble main, .ensemble main:has(#stage.pair) { max-width: 1480px }
+  .ensemble #stage:not(.pair) {
+    height: var(--view); max-height: calc(94vw / var(--aspect) + 48px);
+    max-width: max(450px, calc(var(--view) * var(--aspect)));
+  }
+  .ensemble #stage.pair {
+    aspect-ratio: calc(2 * var(--aspect)); max-height: none;
+    max-width: calc(2 * var(--view) * var(--aspect));
+  }
+}
+@media (max-width: 1060px) {
+  .ensemble nav { gap: 10px }
+  .ensemble nav div + div { padding-left: 10px }
+  .ensemble [data-shot] { padding-inline: 10px }
+  .ensemble [data-shot=glb] span { display: none }
+}
+@media (max-width: 930px) {
+  .ensemble nav { display: grid; grid-template-columns: 1fr auto; gap: 8px }
+  .ensemble .picker { min-width: 0 }
+  .ensemble nav div + div { grid-row: 2; grid-column: 1 / -1; border: 0; padding: 0 }
+  .ensemble nav button { flex: 1 0 auto; padding-inline: 5px }
+  .ensemble .picker button { flex-grow: 0 }
+  .ensemble select { width: min(230px, 100%); min-width: 0; font-size: 14px }
+  .ensemble #stage { --view: clamp(290px, calc(100svh - 265px), 820px) }
+}
+@media (max-width: 720px) {
+  .ensemble #stage img { top: 34px; height: calc(100% - 34px) }
+  .ensemble #stage:not(.pair) { height: min(var(--view), calc(94vw / var(--aspect) + 42px)) }
+  .ensemble #stage.pair { height: min(var(--view), calc(188vw / var(--aspect) + 82px)) }
+  .ensemble #stage.tall.pair { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr; height: min(77vw, var(--view)) }
+  .ensemble figcaption { font-size: 11px; padding: 4px 6px }
+}
+@media (min-width: 721px) and (max-width: 1024px) and (orientation: portrait) {
+  .ensemble #stage.pair:not(.tall) {
+    grid-template-columns: 1fr; grid-template-rows: 1fr 1fr;
+    height: min(var(--view), calc(188vw / var(--aspect) + 80px)); aspect-ratio: auto;
+  }
+}
+@media (max-width: 440px) {
+  .ensemble #match { font-size: 12px; max-width: 82px; text-align: right; white-space: normal; text-wrap: balance }
+  .ensemble select { padding-inline: 3px; font-size: 13px }
+  .ensemble .picker button { min-width: 34px }
+}
+@media (max-height: 520px) and (orientation: landscape) {
+  .ensemble #stage { --view: max(154px, calc(100svh - 166px)) }
+  .ensemble #stage:not(.pair), .ensemble #stage.pair { max-width: none; height: var(--view); max-height: none }
+  .ensemble figcaption { top: 6px; padding: 4px 7px; font-size: 11px }
+  .ensemble #stage img { top: 30px; height: calc(100% - 30px) }
+}
+@media (min-width: 931px) and (max-height: 520px) {
+  .ensemble #stage { --view: max(180px, calc(100svh - 110px)) }
+}

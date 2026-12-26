@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f7f4">
+<title>CSAW · 扳机与拉机柄</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="review.css">
+</head>
+<body class="wide metal controls" data-revision="20" data-change="精修">
+<main>
+  <header><b>CSAW</b><h1>扳机与拉机柄</h1><a href="../images/20-overview.webp">查看整模</a></header>
+  <nav aria-label="对照画面">
+    <div role="group" aria-label="部位">
+      <button data-subject="curve" data-frame="337" data-finish="细拉丝" aria-pressed="true">扳机弧面</button>
+      <button data-subject="blade" data-frame="254" data-finish="弧形亮边" aria-pressed="false">护圈内</button>
+      <button data-subject="handle" data-frame="185" data-finish="哑光双翼" aria-pressed="false">拉机柄</button>
+      <button data-subject="wing" data-frame="178" data-finish="缎面窄棱" aria-pressed="false">侧翼</button>
+    </div>
+    <div role="group" aria-label="对照方式">
+      <button data-shot="front" aria-pressed="true">近景</button>
+      <button data-shot="back" aria-pressed="false">另一侧</button>
+      <button data-shot="side" aria-pressed="false">侧光</button>
+      <button data-shot="pose" aria-pressed="false">动画帧</button>
+      <button data-shot="glb" aria-pressed="false" aria-label="GLB 重导入">GLB<span> 重导入</span></button>
+    </div>
+    <small>同机位、同灯光、同曝光</small>
+  </nav>
+  <div id="stage" class="pair">
+    <figure id="left"><img src="../images/19-curve.webp" alt="19 版 扳机弧面近景"><figcaption>19 版　基准</figcaption></figure>
+    <figure id="right"><img src="../images/20-curve.webp" alt="20 版 扳机弧面近景"><figcaption>20 版　细拉丝</figcaption></figure>
+    <div id="divider" aria-hidden="true">
+      <svg viewBox="0 0 42 42" fill="none" stroke="white" stroke-width="2">
+        <circle cx="21" cy="21" r="20" fill="currentColor"/>
+        <path d="M17 15l-6 6 6 6M25 15l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <input type="range" min="0" max="100" value="32" aria-label="左图显示比例">
+  </div>
+  <p id="error" role="alert" hidden>无法读取对照图。请保留与 viewer 同级的 images 文件夹，再重新打开本页。</p>
+  <footer>
+    <button id="mode" aria-controls="stage">滑动对照</button>
+    <span id="hint"></span>
+    <div class="links"><a href="../images/19-curve.webp">19 版原图</a><a href="../images/20-curve.webp">20 版原图</a></div>
+  </footer>
+</main>
+<script src="review.js"></script>
+</body>
+</html>

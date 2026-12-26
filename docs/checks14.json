@@ -1,0 +1,35 @@
+{
+  "blender": "5.3.1",
+  "objects": 839,
+  "mesh_geometry_matches": 667,
+  "changed_material_slots": [
+    "Grip • wraparound stipple",
+    "Grip • wraparound stipple.001"
+  ],
+  "packed_png": [
+    "Graphite.png",
+    "GripColor.png",
+    "GripNormal.png",
+    "GripRoughness.png",
+    "Peen.png",
+    "Satin.png"
+  ],
+  "modules": 22,
+  "cuts": 13,
+  "frames": 552,
+  "max_matrix_error": 0.0,
+  "reimport": {
+    "CSAW_14.glb": {
+      "triangles": 917692,
+      "first_frame": 0,
+      "last_frame": 551,
+      "max_matrix_error": 4.76837158203125e-07
+    },
+    "CSAW_14_Lite.glb": {
+      "triangles": 454474,
+      "first_frame": 0,
+      "last_frame": 551,
+      "max_matrix_error": 4.76837158203125e-07
+    }
+  }
+}

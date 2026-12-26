@@ -1,0 +1,419 @@
+{
+  "blender": "5.3.1",
+  "objects": 839,
+  "unchanged_base_meshes": 667,
+  "unchanged_text": 48,
+  "unchanged_uv_layers": 388,
+  "unchanged_curves": 45,
+  "packed_png": [
+    "AssistColor",
+    "AssistFinish",
+    "AssistNormal",
+    "CarbonColor",
+    "CarbonFinish",
+    "CarbonNormal",
+    "CoatColor",
+    "CoatFinish",
+    "CoatNormal",
+    "ContourColor",
+    "ContourFinish",
+    "ContourNormal",
+    "DetailColor",
+    "DetailFinish",
+    "DetailNormal",
+    "Graphite",
+    "GripColor",
+    "GripNormal",
+    "GripRoughness",
+    "PatinaColor",
+    "PatinaFinish",
+    "PatinaNormal",
+    "Peen",
+    "ReliefColor",
+    "ReliefFinish",
+    "ReliefNormal",
+    "SandColor",
+    "SandFinish",
+    "SandNormal",
+    "Satin",
+    "SlateColor",
+    "SlateFinish",
+    "SlateNormal",
+    "StampColor",
+    "StampFinish",
+    "StampNormal",
+    "TouchColor",
+    "TouchFinish",
+    "TouchNormal",
+    "WindowColor",
+    "WindowFinish",
+    "WindowNormal"
+  ],
+  "regraded_png": 26,
+  "scalar_materials": 46,
+  "modules": 22,
+  "cuts": 13,
+  "frames": 552,
+  "max_matrix_error": 0.0,
+  "source": {
+    "meshes_checked": 667,
+    "contact_meshes": 660,
+    "contact_vertices": 155441,
+    "new_uv_meshes": 44,
+    "changed_material_slots": 46,
+    "nonmanifold_edges": 0,
+    "nonadjacent_face_intersections": 0
+  },
+  "reimport": {
+    "CSAW_26.glb": {
+      "checked_triangles": 757873,
+      "v25_zero_area": 12,
+      "zero_area": 0,
+      "v25_nonpositive_normal_alignment": 398,
+      "nonpositive_normal_alignment": 0,
+      "unchanged_primitive_geometry": 155,
+      "reprojected_primitives": 15,
+      "rebuilt_legacy_primitives": 36,
+      "closed_meshes_checked": 207,
+      "cross_chart_triangles": 0,
+      "grip_ink": {
+        "triangles_per_side": 205,
+        "samples": 2870,
+        "min_offset": 0.00016082,
+        "max_offset": 0.00033098
+      },
+      "contact_vertices": 624291,
+      "max_transfer_distance": 2.29e-05,
+      "assist_contact_frames": {
+        "11_Charging handle": 0,
+        "13_Dust cover": 0,
+        "20_Port highlight": 0,
+        "21_Ejected prop": 0
+      },
+      "cover_contact_frames": {
+        "cover_to_port": 0,
+        "cover_to_receiver_excluding_hinge": 0,
+        "port_to_window": 0,
+        "port_to_receiver": 148,
+        "boundary_samples": 2646,
+        "sightlines_per_sample": 11,
+        "exposed_rays": 0
+      },
+      "groups": {
+        "01_Red dot": {
+          "primitives": 19,
+          "contact_primitives": 15,
+          "triangles": 113026
+        },
+        "02_Upper receiver": {
+          "primitives": 30,
+          "contact_primitives": 29,
+          "triangles": 78568
+        },
+        "03_Lower receiver": {
+          "primitives": 17,
+          "contact_primitives": 17,
+          "triangles": 64904
+        },
+        "04_Magazine": {
+          "primitives": 5,
+          "contact_primitives": 5,
+          "triangles": 11044
+        },
+        "05_Grip": {
+          "primitives": 8,
+          "contact_primitives": 6,
+          "triangles": 76840
+        },
+        "06_Handguard": {
+          "primitives": 9,
+          "contact_primitives": 7,
+          "triangles": 27789
+        },
+        "07_Stock": {
+          "primitives": 19,
+          "contact_primitives": 18,
+          "triangles": 124560
+        },
+        "08_Muzzle": {
+          "primitives": 5,
+          "contact_primitives": 5,
+          "triangles": 16732
+        },
+        "09_SureFire RC2": {
+          "primitives": 7,
+          "contact_primitives": 6,
+          "triangles": 23744
+        },
+        "10_PEQ box": {
+          "primitives": 15,
+          "contact_primitives": 13,
+          "triangles": 52811
+        },
+        "11_Charging handle": {
+          "primitives": 7,
+          "contact_primitives": 6,
+          "triangles": 13275
+        },
+        "12_Bolt catch": {
+          "primitives": 4,
+          "contact_primitives": 4,
+          "triangles": 6088
+        },
+        "13_Dust cover": {
+          "primitives": 13,
+          "contact_primitives": 13,
+          "triangles": 22964
+        },
+        "14_Folding hinge": {
+          "primitives": 7,
+          "contact_primitives": 7,
+          "triangles": 37174
+        },
+        "15_Angled foregrip": {
+          "primitives": 10,
+          "contact_primitives": 9,
+          "triangles": 23570
+        },
+        "16_Remote lead": {
+          "primitives": 9,
+          "contact_primitives": 9,
+          "triangles": 16904
+        },
+        "17_Pressure switch": {
+          "primitives": 2,
+          "contact_primitives": 2,
+          "triangles": 3764
+        },
+        "18_PEQ status": {
+          "primitives": 1,
+          "contact_primitives": 0,
+          "triangles": 1604
+        },
+        "19_Trigger": {
+          "primitives": 1,
+          "contact_primitives": 1,
+          "triangles": 1276
+        },
+        "20_Port highlight": {
+          "primitives": 13,
+          "contact_primitives": 13,
+          "triangles": 28792
+        },
+        "21_Ejected prop": {
+          "primitives": 2,
+          "contact_primitives": 2,
+          "triangles": 2036
+        },
+        "22_Selector": {
+          "primitives": 6,
+          "contact_primitives": 6,
+          "triangles": 10408
+        }
+      },
+      "triangles": 757873,
+      "first_frame": 0,
+      "last_frame": 551,
+      "max_matrix_error": 4.76837158203125e-07,
+      "compact": {
+        "vertices_checked": 41729,
+        "weights": [
+          0,
+          0.5,
+          1
+        ],
+        "max_position_error": 1.1920928955078125e-07
+      },
+      "subframes": {
+        "samples": 1653,
+        "contact_frames": {
+          "11_Charging handle": 0,
+          "13_Dust cover": 0,
+          "20_Port highlight": 0,
+          "21_Ejected prop": 0
+        }
+      },
+      "cover_subframes": {
+        "samples": 1653,
+        "cover_to_port": 0,
+        "cover_to_receiver_excluding_hinge": 0,
+        "port_to_window": 0
+      }
+    },
+    "CSAW_26_Lite.glb": {
+      "checked_triangles": 374761,
+      "v25_zero_area": 12,
+      "zero_area": 0,
+      "v25_nonpositive_normal_alignment": 502,
+      "nonpositive_normal_alignment": 0,
+      "unchanged_primitive_geometry": 146,
+      "reprojected_primitives": 15,
+      "rebuilt_legacy_primitives": 45,
+      "closed_meshes_checked": 238,
+      "cross_chart_triangles": 0,
+      "grip_ink": {
+        "triangles_per_side": 205,
+        "samples": 2870,
+        "min_offset": 0.00016082,
+        "max_offset": 0.00033098
+      },
+      "contact_vertices": 345770,
+      "max_transfer_distance": 0.0032492,
+      "assist_contact_frames": {
+        "11_Charging handle": 0,
+        "13_Dust cover": 0,
+        "20_Port highlight": 0,
+        "21_Ejected prop": 0
+      },
+      "cover_contact_frames": {
+        "cover_to_port": 0,
+        "cover_to_receiver_excluding_hinge": 0,
+        "port_to_window": 0,
+        "port_to_receiver": 148,
+        "boundary_samples": 1867,
+        "sightlines_per_sample": 11,
+        "exposed_rays": 0
+      },
+      "groups": {
+        "01_Red dot": {
+          "primitives": 19,
+          "contact_primitives": 15,
+          "triangles": 42398
+        },
+        "02_Upper receiver": {
+          "primitives": 30,
+          "contact_primitives": 29,
+          "triangles": 51192
+        },
+        "03_Lower receiver": {
+          "primitives": 17,
+          "contact_primitives": 17,
+          "triangles": 42986
+        },
+        "04_Magazine": {
+          "primitives": 5,
+          "contact_primitives": 5,
+          "triangles": 4908
+        },
+        "05_Grip": {
+          "primitives": 8,
+          "contact_primitives": 6,
+          "triangles": 21596
+        },
+        "06_Handguard": {
+          "primitives": 9,
+          "contact_primitives": 7,
+          "triangles": 19573
+        },
+        "07_Stock": {
+          "primitives": 19,
+          "contact_primitives": 18,
+          "triangles": 63824
+        },
+        "08_Muzzle": {
+          "primitives": 5,
+          "contact_primitives": 5,
+          "triangles": 9708
+        },
+        "09_SureFire RC2": {
+          "primitives": 7,
+          "contact_primitives": 6,
+          "triangles": 12860
+        },
+        "10_PEQ box": {
+          "primitives": 15,
+          "contact_primitives": 13,
+          "triangles": 26225
+        },
+        "11_Charging handle": {
+          "primitives": 7,
+          "contact_primitives": 6,
+          "triangles": 4059
+        },
+        "12_Bolt catch": {
+          "primitives": 4,
+          "contact_primitives": 4,
+          "triangles": 1566
+        },
+        "13_Dust cover": {
+          "primitives": 13,
+          "contact_primitives": 13,
+          "triangles": 19376
+        },
+        "14_Folding hinge": {
+          "primitives": 7,
+          "contact_primitives": 7,
+          "triangles": 21358
+        },
+        "15_Angled foregrip": {
+          "primitives": 10,
+          "contact_primitives": 9,
+          "triangles": 5566
+        },
+        "16_Remote lead": {
+          "primitives": 9,
+          "contact_primitives": 9,
+          "triangles": 4960
+        },
+        "17_Pressure switch": {
+          "primitives": 2,
+          "contact_primitives": 2,
+          "triangles": 2292
+        },
+        "18_PEQ status": {
+          "primitives": 1,
+          "contact_primitives": 0,
+          "triangles": 836
+        },
+        "19_Trigger": {
+          "primitives": 1,
+          "contact_primitives": 1,
+          "triangles": 428
+        },
+        "20_Port highlight": {
+          "primitives": 13,
+          "contact_primitives": 13,
+          "triangles": 15302
+        },
+        "21_Ejected prop": {
+          "primitives": 2,
+          "contact_primitives": 2,
+          "triangles": 1012
+        },
+        "22_Selector": {
+          "primitives": 6,
+          "contact_primitives": 6,
+          "triangles": 2736
+        }
+      },
+      "triangles": 374761,
+      "first_frame": 0,
+      "last_frame": 551,
+      "max_matrix_error": 4.76837158203125e-07,
+      "compact": {
+        "vertices_checked": 21459,
+        "weights": [
+          0,
+          0.5,
+          1
+        ],
+        "max_position_error": 1.1920928955078125e-07
+      },
+      "subframes": {
+        "samples": 1653,
+        "contact_frames": {
+          "11_Charging handle": 0,
+          "13_Dust cover": 0,
+          "20_Port highlight": 0,
+          "21_Ejected prop": 0
+        }
+      },
+      "cover_subframes": {
+        "samples": 1653,
+        "cover_to_port": 0,
+        "cover_to_receiver_excluding_hinge": 0,
+        "port_to_window": 0
+      }
+    }
+  }
+}

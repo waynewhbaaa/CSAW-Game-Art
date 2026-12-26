@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f7f4">
+<title>CSAW · PEQ 外壳对照</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="review.css">
+</head>
+<body class="wide" data-part="PEQ" data-revision="15" data-change="细砂纹" data-detail="shell">
+<main>
+  <header><b>CSAW</b><h1>PEQ 外壳对照</h1><a href="../images/15-overview.webp">查看整模</a></header>
+  <nav aria-label="对照画面">
+    <button data-shot="shell" aria-pressed="true">外壳近景</button>
+    <button data-shot="top" aria-pressed="false">俯视</button>
+    <button data-shot="left" aria-pressed="false">另一侧</button>
+    <button data-shot="glb" aria-pressed="false">GLB 重导入</button>
+    <small>同机位、同灯光、同曝光</small>
+  </nav>
+  <div id="stage">
+    <figure id="left"><img src="../images/14-shell.webp" alt="14 版 PEQ 外壳近景"><figcaption>14 版　基准</figcaption></figure>
+    <figure id="right"><img src="../images/15-shell.webp" alt="15 版 PEQ 外壳近景"><figcaption>15 版　细砂纹</figcaption></figure>
+    <div id="divider" aria-hidden="true">
+      <svg viewBox="0 0 42 42" fill="none" stroke="white" stroke-width="2">
+        <circle cx="21" cy="21" r="20" fill="currentColor"/>
+        <path d="M17 15l-6 6 6 6M25 15l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <input type="range" min="0" max="100" value="50" aria-label="左图显示比例">
+  </div>
+  <p id="error" role="alert" hidden>无法读取对照图。请保留与 viewer 同级的 images 文件夹，再重新打开本页。</p>
+  <footer>
+    <button id="mode" aria-controls="stage">并排查看</button>
+    <span id="hint"></span>
+    <div class="links"><a href="../images/14-shell.webp">14 版原图</a><a href="../images/15-shell.webp">15 版原图</a></div>
+  </footer>
+</main>
+<script src="review.js"></script>
+</body>
+</html>

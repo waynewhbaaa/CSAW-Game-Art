@@ -1,0 +1,240 @@
+{
+  "blender": "5.3.1",
+  "objects": 839,
+  "unchanged_base_meshes": 667,
+  "unchanged_text": 48,
+  "unchanged_bezier_points": 12,
+  "adjusted_local_transforms": [
+    "AFG • side flutes",
+    "AFG • side flutes.001",
+    "AFG • side flutes.002",
+    "AFG • side flutes.003",
+    "AFG • side flutes.004",
+    "AFG • side flutes.005",
+    "AFG • side flutes.006",
+    "AFG • side flutes.007",
+    "Mark • AFG  /  02",
+    "Mark • AFG  /  02.001"
+  ],
+  "changed_material_slots": [
+    "AFG • continuous open brace",
+    "AFG • front insert",
+    "AFG • front land",
+    "AFG • front land.001",
+    "AFG • front land.002",
+    "AFG • front land.003",
+    "AFG • front land.004",
+    "AFG • front land.005",
+    "AFG • front land.006",
+    "AFG • front land.007",
+    "AFG • front land.008",
+    "AFG • front land.009",
+    "AFG • front land.010",
+    "AFG • front land.011",
+    "AFG • front land.012",
+    "AFG • front relief",
+    "AFG • front relief.001",
+    "AFG • heel seam",
+    "AFG • heel seam.001",
+    "AFG • index stop",
+    "AFG • lower insert",
+    "AFG • lower shoulder",
+    "AFG • lower shoulder.001",
+    "AFG • pommel",
+    "AFG • side flutes",
+    "AFG • side flutes.001",
+    "AFG • side flutes.002",
+    "AFG • side flutes.003",
+    "AFG • side flutes.004",
+    "AFG • side flutes.005",
+    "AFG • side flutes.006",
+    "AFG • side flutes.007",
+    "AFG • stepped spine",
+    "AFG • toe pad",
+    "AFG • traction land",
+    "AFG • traction land.001",
+    "AFG • traction land.002",
+    "AFG • traction land.003",
+    "AFG • traction land.004",
+    "AFG • traction land.005",
+    "AFG • traction land.006",
+    "AFG • traction land.007",
+    "AFG • traction land.008",
+    "AFG • traction land.009",
+    "AFG • traction land.010",
+    "AFG • traction land.011",
+    "Lead • curved remote wire",
+    "Lead • pad ferrule",
+    "Lead • pad ferrule.001",
+    "Lead • pad ferrule.002",
+    "Lead • pad rear boot",
+    "Lead • plug",
+    "Lead • retaining strap",
+    "Lead • strain relief",
+    "Lead • strain relief.001",
+    "Lead • strain relief.002",
+    "Lead • strain relief.003",
+    "Lead • strap arm",
+    "Lead • tapered sleeve",
+    "Mark • AFG  /  02",
+    "Mark • AFG  /  02.001",
+    "Remote • base",
+    "Remote • clamp",
+    "Remote • clamp.001",
+    "Remote • collar",
+    "Remote • dark lens",
+    "Switch • center pad",
+    "Switch • ribbed rubber"
+  ],
+  "packed_png": [
+    "CarbonColor.png",
+    "CarbonFinish.png",
+    "CarbonNormal.png",
+    "CoatColor.png",
+    "CoatFinish.png",
+    "CoatNormal.png",
+    "Graphite.png",
+    "GripColor.png",
+    "GripNormal.png",
+    "GripRoughness.png",
+    "PatinaColor.png",
+    "PatinaFinish.png",
+    "PatinaNormal.png",
+    "Peen.png",
+    "SandColor.png",
+    "SandFinish.png",
+    "SandNormal.png",
+    "Satin.png",
+    "TouchColor.png",
+    "TouchFinish.png",
+    "TouchNormal.png"
+  ],
+  "modules": 22,
+  "cuts": 13,
+  "frames": 552,
+  "max_matrix_error": 0.0,
+  "reimport": {
+    "CSAW_19.glb": {
+      "unchanged_meshes": 19,
+      "unchanged_primitives": 179,
+      "retextured_primitives": 12,
+      "other_rebuilt_primitives": 9,
+      "checked_pieces": 94,
+      "checked_triangles": 44238,
+      "v18_zero_area": 0,
+      "v19_zero_area": 0,
+      "v18_opposed_mean_normals": 231,
+      "opposed_mean_normals": 0,
+      "nonmanifold_edges": 0,
+      "self_intersections": 0,
+      "cross_chart_triangles": 0,
+      "seating": {
+        "strokes_on_inserts": 8,
+        "labels": 2,
+        "label_samples": 984,
+        "hidden": 0,
+        "max_gap_scene_units": 0.00025003403425216675
+      },
+      "profiles": {
+        "foregrip_side": {
+          "samples": 626688,
+          "v18_full_covered": 241244,
+          "changed": 76,
+          "off_boundary": 3
+        },
+        "foregrip_under": {
+          "samples": 294912,
+          "v18_full_covered": 200002,
+          "changed": 220,
+          "off_boundary": 2
+        },
+        "lead_top": {
+          "samples": 442368,
+          "v18_full_covered": 148545,
+          "changed": 163,
+          "off_boundary": 24
+        },
+        "pressure_side": {
+          "samples": 102400,
+          "v18_full_covered": 55624,
+          "changed": 591,
+          "off_boundary": 279
+        }
+      },
+      "triangles": 785530,
+      "first_frame": 0,
+      "last_frame": 551,
+      "max_matrix_error": 4.76837158203125e-07,
+      "compact": {
+        "vertices_checked": 41729,
+        "weights": [
+          0,
+          0.5,
+          1
+        ],
+        "max_position_error": 1.1920928955078125e-07
+      }
+    },
+    "CSAW_19_Lite.glb": {
+      "unchanged_meshes": 19,
+      "unchanged_primitives": 179,
+      "retextured_primitives": 12,
+      "other_rebuilt_primitives": 9,
+      "checked_pieces": 94,
+      "checked_triangles": 11122,
+      "v18_zero_area": 0,
+      "v19_zero_area": 0,
+      "v18_opposed_mean_normals": 127,
+      "opposed_mean_normals": 0,
+      "nonmanifold_edges": 0,
+      "self_intersections": 0,
+      "cross_chart_triangles": 0,
+      "seating": {
+        "strokes_on_inserts": 8,
+        "labels": 2,
+        "label_samples": 984,
+        "hidden": 0,
+        "max_gap_scene_units": 0.00025004148483276367
+      },
+      "profiles": {
+        "foregrip_side": {
+          "samples": 626688,
+          "v18_full_covered": 241244,
+          "changed": 380,
+          "off_boundary": 26
+        },
+        "foregrip_under": {
+          "samples": 294912,
+          "v18_full_covered": 200002,
+          "changed": 198,
+          "off_boundary": 2
+        },
+        "lead_top": {
+          "samples": 442368,
+          "v18_full_covered": 148545,
+          "changed": 496,
+          "off_boundary": 18
+        },
+        "pressure_side": {
+          "samples": 102400,
+          "v18_full_covered": 55624,
+          "changed": 586,
+          "off_boundary": 311
+        }
+      },
+      "triangles": 431971,
+      "first_frame": 0,
+      "last_frame": 551,
+      "max_matrix_error": 4.76837158203125e-07,
+      "compact": {
+        "vertices_checked": 21459,
+        "weights": [
+          0,
+          0.5,
+          1
+        ],
+        "max_position_error": 1.1920928955078125e-07
+      }
+    }
+  }
+}

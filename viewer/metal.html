@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f7f4">
+<title>CSAW · 黑色机匣与护木</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="review.css">
+</head>
+<body class="wide metal" data-revision="16" data-change="缎黑">
+<main>
+  <header><b>CSAW</b><h1>黑色机匣与护木</h1><a href="../images/16-overview.webp">查看整模</a></header>
+  <nav aria-label="对照画面">
+    <div role="group" aria-label="部位">
+      <button data-subject="receiver" aria-pressed="true">机匣</button>
+      <button data-subject="guard" aria-pressed="false">护木</button>
+      <button data-subject="junction" aria-pressed="false">交界处</button>
+    </div>
+    <div role="group" aria-label="对照方式">
+      <button data-shot="front" aria-pressed="true">近景</button>
+      <button data-shot="back" aria-pressed="false">另一侧</button>
+      <button data-shot="side" aria-pressed="false">侧光</button>
+      <button data-shot="glb" aria-pressed="false">GLB 重导入</button>
+    </div>
+    <small>同机位、同灯光、同曝光</small>
+  </nav>
+  <div id="stage">
+    <figure id="left"><img src="../images/15-receiver.webp" alt="15 版 机匣近景"><figcaption>15 版　基准</figcaption></figure>
+    <figure id="right"><img src="../images/16-receiver.webp" alt="16 版 机匣近景"><figcaption>16 版　缎黑</figcaption></figure>
+    <div id="divider" aria-hidden="true">
+      <svg viewBox="0 0 42 42" fill="none" stroke="white" stroke-width="2">
+        <circle cx="21" cy="21" r="20" fill="currentColor"/>
+        <path d="M17 15l-6 6 6 6M25 15l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <input type="range" min="0" max="100" value="50" aria-label="左图显示比例">
+  </div>
+  <p id="error" role="alert" hidden>无法读取对照图。请保留与 viewer 同级的 images 文件夹，再重新打开本页。</p>
+  <footer>
+    <button id="mode" aria-controls="stage">并排查看</button>
+    <span id="hint"></span>
+    <div class="links"><a href="../images/15-receiver.webp">15 版原图</a><a href="../images/16-receiver.webp">16 版原图</a></div>
+  </footer>
+</main>
+<script src="review.js"></script>
+</body>
+</html>

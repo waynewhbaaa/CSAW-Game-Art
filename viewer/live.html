@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f9faf7">
+  <title>CSAW · 实时 3D 查看器 V27</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%230b5945' d='M16 1 30 9 16 17 2 9ZM2 13 14 20V31L2 24ZM30 13 18 20V31L30 24Z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="live.css">
+  <script src="live.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="wordmark">
+      <svg viewBox="0 0 36 36" aria-hidden="true">
+        <path fill="#114d3e" d="M18 1 33 9.4 26.8 13 18 8 9.2 13 3 9.4Z M2 12l6.2 3.5v9.9l8.3 4.7v5.6L2 27.4Z M34 12v15.4l-14.5 8.3v-5.6l8.3-4.7v-9.9Z"/>
+        <path fill="#33876a" d="m18 11 7.3 4.2-7.3 4.2-7.3-4.2Zm-7.3 7.1 6 3.5v5.7l-6-3.4Zm14.6 0v5.8l-6 3.4v-5.7Z"/>
+      </svg>
+      <b>CSAW</b><span>V27</span>
+    </div>
+    <h1>实时 3D 查看器</h1>
+    <div class="space"></div>
+    <div class="tier tabs" role="group" aria-label="模型精度">
+      <button data-tier="full" title="完整版 · 76.67 MB" aria-pressed="false">完整版</button>
+      <button data-tier="lite" title="轻量版 · 60.53 MB" aria-pressed="false">Lite</button>
+    </div>
+    <div class="utility">
+      <button id="open" title="打开本地 GLB" data-icon="folder"></button>
+      <button id="help" title="操作指南与快捷键" data-icon="help"></button>
+      <button id="fullscreen" title="进入全屏" data-icon="expand"></button>
+    </div>
+    <input id="files" type="file" accept=".glb" multiple hidden>
+  </header>
+
+  <div id="workspace">
+    <button id="backdrop" tabindex="-1" aria-label="收起部件列表" hidden></button>
+    <aside id="library" aria-label="部件列表" hidden>
+      <div class="library-title">
+        <span data-icon="layers"></span><h2>模型部件</h2><span id="count">22</span>
+        <button id="close-list" class="end" title="收起部件列表" data-icon="collapse"></button>
+      </div>
+      <label class="search">
+        <span data-icon="search"></span><input id="search" type="search" placeholder="搜索部件名称或编号" aria-label="搜索部件名称或编号" autocomplete="off"><kbd>/</kbd>
+      </label>
+      <div id="parts"></div>
+      <div id="no-results" hidden>没有匹配的部件</div>
+      <div class="library-foot">
+        <span id="hidden-count"></span>
+        <button id="show-all" class="end" data-icon="eye">全部显示</button>
+      </div>
+    </aside>
+
+    <main>
+      <div id="stage">
+        <div class="floor"></div>
+        <canvas id="canvas" tabindex="0" aria-label="3D 模型。拖动旋转，滚轮缩放，右键拖动平移，单击选择部件。"></canvas>
+        <div id="selection" hidden aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="top-tools tools">
+          <div class="left-tools">
+            <button id="parts-toggle" title="模型部件" aria-controls="library" aria-expanded="false" data-icon="layers"><span>部件</span></button>
+            <label class="select view" title="切换视角">
+              <span data-icon="view"></span><span id="view-name">斜侧视图</span><span data-icon="down"></span>
+              <select id="view" aria-label="视角">
+                <option value="studio">斜侧视图</option><option value="right">右侧视图</option>
+                <option value="left">左侧视图</option><option value="top">俯视图</option>
+                <option value="front">前视图</option><option value="rear">后视图</option>
+                <option value="free" hidden disabled>自由视角</option>
+              </select>
+            </label>
+          </div>
+          <div class="modes tabs" role="group" aria-label="显示模式">
+            <button data-mode="material" aria-pressed="true" data-icon="ball" title="材质"><span>材质</span></button>
+            <button data-mode="wire" aria-pressed="false" data-icon="wire" title="线框"><span>线框</span></button>
+            <button data-mode="normals" aria-pressed="false" data-icon="normal" title="法线"><span>法线</span></button>
+          </div>
+          <label class="select light" title="环境光">
+            <span data-icon="sun"></span><span id="light-name">影棚光</span><span data-icon="down"></span>
+            <select id="light" aria-label="环境光">
+              <option value="studio">影棚光</option><option value="day">日光</option><option value="rim">侧逆光</option>
+            </select>
+          </label>
+        </div>
+        <div id="context" class="tools panel" hidden>
+          <b id="part-name"></b><small id="part-size"></small>
+          <button id="focus" data-icon="focus" title="聚焦 (F)"><span>聚焦</span></button>
+          <button id="solo" data-icon="solo" title="单独显示 (I)" aria-pressed="false"><span>独显</span></button>
+          <button id="hide" data-icon="off" title="隐藏 (H)"><span>隐藏</span></button>
+          <button id="deselect" data-icon="close" title="取消选择 (Esc)"></button>
+        </div>
+        <div class="axes tools" aria-hidden="true">
+          <svg id="axes" viewBox="-43 -43 86 86">
+            <g stroke="#c47558"><line/><text>X</text></g>
+            <g stroke="#408568"><line/><text>Y</text></g>
+            <g stroke="#557dba"><line/><text>Z</text></g>
+            <circle r="3" fill="currentColor"/>
+          </svg>
+        </div>
+        <div class="camera tools panel">
+          <button id="in" data-icon="plus" title="放大 (+)"></button>
+          <button id="out" data-icon="minus" title="缩小 (−)"></button>
+          <button id="home" data-icon="reset" title="复位视角 (R)"></button>
+        </div>
+        <div class="explode tools panel">
+          <button id="explode" aria-pressed="false" title="切换爆炸视图 (E)" data-icon="explode">爆炸视图</button>
+          <input id="spread" aria-label="爆炸程度" type="range" min="0" max="100" value="0">
+          <output id="percent" for="spread">0%</output>
+        </div>
+        <div id="notice" role="status" hidden></div>
+        <button id="empty" class="panel" hidden></button>
+        <div id="gate" role="region" aria-label="载入模型">
+          <img id="poster" src="../images/26-overview.webp" alt="26 版整模静态预览">
+          <div class="gate-content">
+            <strong id="progress-label" role="status">正在准备 3D 视图…</strong>
+            <progress id="progress" max="100" aria-label="加载进度"></progress>
+            <p id="instructions" hidden></p>
+            <div class="gate-actions">
+              <button id="choose" class="primary" data-icon="folder" hidden>选择模型</button>
+              <button id="retry" hidden>重新加载</button>
+              <a id="still" href="../images/26-overview.webp" hidden>查看静态大图</a>
+            </div>
+            <noscript>启用 JavaScript 后可查看实时 3D 模型。</noscript>
+          </div>
+        </div>
+      </div>
+
+      <section class="transport" aria-label="动画控制">
+        <div class="playback">
+          <button id="prev" data-icon="prev" title="上一帧 (←)"></button>
+          <button id="play" data-icon="play" title="播放 (空格)" aria-pressed="false"></button>
+          <button id="next" data-icon="next" title="下一帧 (→)"></button>
+        </div>
+        <div class="track">
+          <div class="meta">
+            <label class="select chapter">
+              <span id="number">01</span><span id="chapter">整体外观</span><span data-icon="down"></span>
+              <select id="shot" aria-label="跳转分镜"></select>
+            </label>
+            <div class="frame end">
+              <input type="number" id="frame" aria-label="当前帧" min="1" max="552" value="1" inputmode="numeric">
+              <span>/ 552 帧</span>
+            </div>
+          </div>
+          <div class="ruler">
+            <input id="timeline" type="range" min="1" max="552" value="1" aria-label="动画时间轴">
+            <div id="ticks" aria-hidden="true"></div>
+          </div>
+        </div>
+        <div class="settings">
+          <label class="select speed" title="播放速度">
+            <span id="rate">1×</span><span data-icon="down"></span>
+            <select id="speed" aria-label="播放速度">
+              <option value="0.25">0.25×</option><option value="0.5">0.5×</option>
+              <option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option>
+            </select>
+          </label>
+          <button id="loop" data-icon="loop" aria-pressed="true" title="循环播放"></button>
+        </div>
+      </section>
+      <footer>
+        <div class="metrics">
+          <span data-icon="activity"></span>
+          <span title="连续绘制时的实测帧率，静止时按需绘制"><b id="fps">—</b> FPS</span>
+          <span title="当前画面的 Draw Calls">绘制调用 <b id="draws">—</b></span>
+          <span title="当前模型总三角面，含暂时隐藏的部件">三角面 <b id="triangles">—</b></span>
+          <span title="从读取模型到首次提交绘制">加载 <b id="load-time">—</b></span>
+        </div>
+        <div class="guide end"><span data-icon="mouse"></span>拖动旋转<i></i>滚轮缩放<i></i>右键平移</div>
+      </footer>
+    </main>
+  </div>
+
+  <dialog id="manual" aria-labelledby="help-title">
+    <div class="dialog-heading"><h2 id="help-title">操作指南</h2><button class="end" id="dismiss" title="关闭" data-icon="close"></button></div>
+    <p>单击模型或列表选择部件。拖动旋转，滚轮缩放，右键或按住 Shift 拖动平移。触屏用单指旋转，双指缩放或平移。</p>
+    <dl>
+      <div><dt>播放或暂停</dt><dd>空格</dd></div><div><dt>逐帧查看</dt><dd>← →</dd></div>
+      <div><dt>搜索部件</dt><dd>/</dd></div><div><dt>复位视角</dt><dd>R</dd></div>
+      <div><dt>聚焦</dt><dd>F</dd></div><div><dt>单独显示</dt><dd>I</dd></div>
+      <div><dt>隐藏所选</dt><dd>H</dd></div><div><dt>爆炸视图</dt><dd>E</dd></div>
+      <div><dt>取消选择</dt><dd>Esc</dd></div><div><dt>缩放</dt><dd>+ −</dd></div>
+    </dl>
+    <p>V27 使用 26 版两档 GLB。分镜菜单按工程帧号定位动作，视角由你控制。切换精度时保留当前查看状态。</p>
+    <small>24 帧 / 秒 · 552 帧 · 13 个分镜</small>
+  </dialog>
+</body>
+</html>

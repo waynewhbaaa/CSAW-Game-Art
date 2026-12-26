@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f7f4">
+<title>CSAW · 整模与部件精修</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="review.css">
+</head>
+<body class="wide metal ensemble" data-revision="26" data-change="精修">
+<main>
+  <header><b>CSAW</b><h1>整模与部件精修</h1><a href="../images/26-overview.webp">整模原图</a></header>
+  <nav aria-label="对照画面">
+    <div class="picker" role="group" aria-label="选择部件">
+      <button id="prev" aria-controls="module stage" aria-label="上一组" title="上一组"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M13 4l-6 6 6 6"/></svg></button>
+      <select id="module" aria-controls="stage" aria-label="整模与部件">
+        <option value="g00" data-format="P" data-frame="122" data-finish="整体明暗">整模 · 22 组部件</option>
+        <option value="g01" data-format="S" data-frame="260" data-finish="外圈与镜框">01　红点瞄具</option>
+        <option value="g02" data-format="W" data-frame="200" data-finish="肩线与斜面">02　上机匣</option>
+        <option value="g03" data-format="W" data-frame="396" data-finish="字面与暗槽">03　下机匣</option>
+        <option value="g04" data-format="T" data-tall data-frame="396" data-finish="压槽与侧棱">04　弹匣</option>
+        <option value="g05" data-format="G" data-tall data-frame="337" data-finish="颗粒与字面">05　握把</option>
+        <option value="g06" data-format="W" data-frame="525" data-finish="孔槽与外棱">06　护木</option>
+        <option value="g07" data-format="S" data-frame="122" data-finish="肩部与尾垫">07　枪托</option>
+        <option value="g08" data-format="W" data-frame="260" data-finish="外缘与拉丝">08　枪口</option>
+        <option value="g09" data-format="W" data-frame="260" data-finish="筒身与刻字">09　消音器</option>
+        <option value="g10" data-format="S" data-frame="49" data-finish="砂色与面板">10　PEQ 指示器</option>
+        <option value="g11" data-format="W" data-frame="185" data-finish="侧翼与脊线">11　拉机柄</option>
+        <option value="g12" data-format="T" data-tall data-frame="443" data-finish="横纹与侧边">12　挂机释放片</option>
+        <option value="g13" data-format="W" data-back="200" data-frame="176" data-finish="折面与卷边">13　防尘盖</option>
+        <option value="g14" data-format="S" data-front="125" data-back="1" data-frame="105" data-finish="转轴与圆章">14　折叠座</option>
+        <option value="g15" data-format="W" data-frame="260" data-finish="托面与细棱">15　三角前握把</option>
+        <option value="g16" data-format="W" data-frame="49" data-finish="线皮与端套">16　鼠尾线与底座</option>
+        <option value="g17" data-format="S" data-frame="49" data-finish="压板与软边">17　压力开关</option>
+        <option value="g18" data-format="S" data-front="49" data-frame="54" data-finish="亮心与边缘">18　指示灯和光效</option>
+        <option value="g19" data-format="W" data-frame="254" data-finish="弧面与暗部">19　单片扳机</option>
+        <option value="g20" data-format="W" data-front="200" data-frame="185" data-finish="窗内光泽">20　抛壳窗明暗</option>
+        <option value="g21" data-format="S" data-front="258" data-frame="256" data-finish="黄铜与磨痕">21　弹壳道具</option>
+        <option value="g22" data-format="S" data-frame="235" data-finish="拨杆与刻线">22　快慢机</option>
+      </select>
+      <button id="next" aria-controls="module stage" aria-label="下一组" title="下一组"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M7 4l6 6-6 6"/></svg></button>
+    </div>
+    <div role="group" aria-label="对照方式">
+      <button data-shot="front" aria-pressed="true">主视角</button>
+      <button data-shot="back" aria-pressed="false">换角度</button>
+      <button data-shot="side" aria-pressed="false">侧光</button>
+      <button data-shot="pose" aria-pressed="false">动画帧</button>
+      <button data-shot="glb" aria-pressed="false" aria-label="GLB 重导入">GLB<span> 重导入</span></button>
+    </div>
+    <small id="match" aria-live="polite">工程第 1 帧</small>
+  </nav>
+  <div id="stage" data-format="P">
+    <figure id="left"><img src="../images/25-g00.webp" alt="25 版 整模主视角"><figcaption>25 版　基准</figcaption></figure>
+    <figure id="right"><img src="../images/26-g00.webp" alt="26 版 整模主视角"><figcaption>26 版　整体明暗</figcaption></figure>
+    <div id="divider" aria-hidden="true">
+      <svg viewBox="0 0 42 42" fill="none" stroke="white" stroke-width="2">
+        <circle cx="21" cy="21" r="20" fill="currentColor"/>
+        <path d="M17 15l-6 6 6 6M25 15l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <input type="range" min="0" max="100" value="38" aria-label="左图显示比例">
+  </div>
+  <p id="error" role="alert" hidden>无法读取对照图。请保留与 viewer 同级的 images 文件夹，再重新打开本页。</p>
+  <footer>
+    <button id="mode" aria-controls="stage">并排查看</button>
+    <span id="hint"></span>
+    <div class="links"><a href="../images/25-g00.webp">25 版原图</a><a href="../images/26-g00.webp">26 版原图</a></div>
+  </footer>
+</main>
+<script src="review.js"></script>
+</body>
+</html>

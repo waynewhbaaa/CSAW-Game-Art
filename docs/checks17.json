@@ -1,0 +1,178 @@
+{
+  "blender": "5.3.1",
+  "objects": 839,
+  "unchanged_base_meshes": 667,
+  "changed_material_slots": [
+    "CTR • continuous cheek",
+    "CTR • contoured spine",
+    "CTR • heel medallion",
+    "CTR • inner lever",
+    "CTR • inset word panel",
+    "CTR • inset word panel.001",
+    "CTR • latch bevel",
+    "CTR • latch bevel.001",
+    "CTR • lever face",
+    "CTR • lever face.001",
+    "CTR • lever molding",
+    "CTR • lever molding.001",
+    "CTR • lip inside triangle",
+    "CTR • lip inside triangle.001",
+    "CTR • molded trisect",
+    "CTR • open triangle",
+    "CTR • recessed heel pattern",
+    "CTR • rolled edge",
+    "CTR • rolled edge.001",
+    "CTR • rubber shoulder pad",
+    "CTR • socket reinforcement",
+    "CTR • socket reinforcement.001",
+    "CTR • swept latch shroud",
+    "CTR • three molded slot rims",
+    "CTR • three molded slot rims.001",
+    "Floorplate",
+    "Floorplate • lip",
+    "Magazine • formed shell",
+    "Magazine • spine",
+    "Magazine • spine.001",
+    "Rear seam",
+    "Rear seam.001"
+  ],
+  "packed_png": [
+    "CarbonColor.png",
+    "CarbonFinish.png",
+    "CarbonNormal.png",
+    "Graphite.png",
+    "GripColor.png",
+    "GripNormal.png",
+    "GripRoughness.png",
+    "PatinaColor.png",
+    "PatinaFinish.png",
+    "PatinaNormal.png",
+    "Peen.png",
+    "SandColor.png",
+    "SandFinish.png",
+    "SandNormal.png",
+    "Satin.png"
+  ],
+  "modules": 22,
+  "cuts": 13,
+  "frames": 552,
+  "max_matrix_error": 0.0,
+  "reimport": {
+    "CSAW_17.glb": {
+      "unchanged_meshes": 20,
+      "unchanged_primitives": 192,
+      "retextured_primitives": 8,
+      "stock_label_matches_v16_full": true,
+      "checked_pieces": 32,
+      "checked_triangles": 58432,
+      "v16_zero_area": 831,
+      "v17_zero_area": 0,
+      "opposed_mean_normals": 0,
+      "nonmanifold_edges": 0,
+      "self_intersections": 0,
+      "cross_chart_triangles": 0,
+      "profiles": {
+        "cheek": {
+          "samples": 540672,
+          "v16_hits": 381601,
+          "hits": 381616,
+          "changed_samples": 15
+        },
+        "web": {
+          "samples": 1580544,
+          "v16_hits": 450963,
+          "hits": 450963,
+          "changed_samples": 0
+        },
+        "heel": {
+          "samples": 466944,
+          "v16_hits": 297412,
+          "hits": 297412,
+          "changed_samples": 0
+        },
+        "magazine": {
+          "samples": 811008,
+          "v16_hits": 497475,
+          "hits": 497461,
+          "changed_samples": 14
+        },
+        "heel_inset_vs_full": {
+          "samples": 231840,
+          "changed_samples": 0,
+          "lost_interior_samples": 0
+        }
+      },
+      "triangles": 874670,
+      "first_frame": 0,
+      "last_frame": 551,
+      "max_matrix_error": 4.76837158203125e-07,
+      "compact": {
+        "vertices_checked": 41729,
+        "weights": [
+          0,
+          0.5,
+          1
+        ],
+        "max_position_error": 1.1920928955078125e-07
+      }
+    },
+    "CSAW_17_Lite.glb": {
+      "unchanged_meshes": 20,
+      "unchanged_primitives": 191,
+      "retextured_primitives": 8,
+      "stock_label_matches_v16_full": true,
+      "checked_pieces": 32,
+      "checked_triangles": 27742,
+      "v16_zero_area": 828,
+      "v17_zero_area": 0,
+      "opposed_mean_normals": 0,
+      "nonmanifold_edges": 0,
+      "self_intersections": 0,
+      "cross_chart_triangles": 0,
+      "profiles": {
+        "cheek": {
+          "samples": 540672,
+          "v16_hits": 381601,
+          "hits": 381536,
+          "changed_samples": 229
+        },
+        "web": {
+          "samples": 1580544,
+          "v16_hits": 450963,
+          "hits": 450963,
+          "changed_samples": 0
+        },
+        "heel": {
+          "samples": 466944,
+          "v16_hits": 297412,
+          "hits": 297410,
+          "changed_samples": 2
+        },
+        "magazine": {
+          "samples": 811008,
+          "v16_hits": 497475,
+          "hits": 497461,
+          "changed_samples": 14
+        },
+        "heel_inset_vs_full": {
+          "samples": 231840,
+          "changed_samples": 22,
+          "lost_interior_samples": 0
+        }
+      },
+      "triangles": 435767,
+      "first_frame": 0,
+      "last_frame": 551,
+      "max_matrix_error": 4.76837158203125e-07,
+      "compact": {
+        "vertices_checked": 21459,
+        "weights": [
+          0,
+          0.5,
+          1
+        ],
+        "max_position_error": 1.1920928955078125e-07
+      }
+    }
+  }
+}

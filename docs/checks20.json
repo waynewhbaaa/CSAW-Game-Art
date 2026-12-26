@@ -1,0 +1,204 @@
+{
+  "blender": "5.3.1",
+  "objects": 839,
+  "unchanged_base_meshes": 667,
+  "unchanged_text": 48,
+  "unchanged_bezier_points": 12,
+  "adjusted_local_transforms": [
+    "Mark • X  /  02",
+    "Recess.004",
+    "Recess.005",
+    "Seat.004",
+    "Seat.005",
+    "Socket head.004",
+    "Socket head.005"
+  ],
+  "changed_material_slots": [
+    "Handle • bridge",
+    "Handle • center channel",
+    "Handle • gripping edge",
+    "Handle • gripping edge.001",
+    "Handle • inset",
+    "Handle • inset.001",
+    "Handle • shoulder",
+    "Handle • spine",
+    "Handle • swept wing",
+    "Handle • swept wing.001",
+    "Mark • X  /  02",
+    "Socket head.004",
+    "Socket head.005",
+    "Trigger • curved blade",
+    "Wing • flutes",
+    "Wing • flutes.001"
+  ],
+  "packed_png": [
+    "CarbonColor.png",
+    "CarbonFinish.png",
+    "CarbonNormal.png",
+    "CoatColor.png",
+    "CoatFinish.png",
+    "CoatNormal.png",
+    "Graphite.png",
+    "GripColor.png",
+    "GripNormal.png",
+    "GripRoughness.png",
+    "PatinaColor.png",
+    "PatinaFinish.png",
+    "PatinaNormal.png",
+    "Peen.png",
+    "SandColor.png",
+    "SandFinish.png",
+    "SandNormal.png",
+    "Satin.png",
+    "SlateColor.png",
+    "SlateFinish.png",
+    "SlateNormal.png",
+    "TouchColor.png",
+    "TouchFinish.png",
+    "TouchNormal.png"
+  ],
+  "modules": 22,
+  "cuts": 13,
+  "frames": 552,
+  "max_matrix_error": 0.0,
+  "reimport": {
+    "CSAW_20.glb": {
+      "unchanged_meshes": 20,
+      "unchanged_primitives": 192,
+      "retextured_primitives": 6,
+      "other_rebuilt_primitives": 2,
+      "checked_pieces": 20,
+      "checked_triangles": 14551,
+      "v19_zero_area": 0,
+      "v20_zero_area": 0,
+      "v19_opposed_mean_normals": 50,
+      "opposed_mean_normals": 0,
+      "nonmanifold_edges": 0,
+      "self_intersections": 0,
+      "cross_chart_triangles": 0,
+      "inner_curve": {
+        "samples": 189,
+        "v19_max_step_degrees": 10.263345840883137,
+        "max_step_degrees": 0.41820699553125346
+      },
+      "guard": {
+        "frames": 552,
+        "intersections_with_lower_arc": 0
+      },
+      "seating": {
+        "seats_on_wings": 2,
+        "label_samples": 309,
+        "hidden": 0,
+        "max_gap_scene_units": 0.00018003955483436584
+      },
+      "profiles": {
+        "trigger_side": {
+          "samples": 227328,
+          "v19_full_covered": 60807,
+          "changed": 472,
+          "off_boundary": 86
+        },
+        "trigger_front": {
+          "samples": 132608,
+          "v19_full_covered": 67716,
+          "changed": 156,
+          "off_boundary": 76
+        },
+        "handle_top": {
+          "samples": 630784,
+          "v19_full_covered": 202982,
+          "changed": 17,
+          "off_boundary": 0
+        },
+        "handle_rear": {
+          "samples": 234624,
+          "v19_full_covered": 143849,
+          "changed": 492,
+          "off_boundary": 337
+        }
+      },
+      "triangles": 785038,
+      "first_frame": 0,
+      "last_frame": 551,
+      "max_matrix_error": 4.76837158203125e-07,
+      "compact": {
+        "vertices_checked": 41729,
+        "weights": [
+          0,
+          0.5,
+          1
+        ],
+        "max_position_error": 1.1920928955078125e-07
+      }
+    },
+    "CSAW_20_Lite.glb": {
+      "unchanged_meshes": 20,
+      "unchanged_primitives": 192,
+      "retextured_primitives": 6,
+      "other_rebuilt_primitives": 2,
+      "checked_pieces": 20,
+      "checked_triangles": 3347,
+      "v19_zero_area": 0,
+      "v20_zero_area": 0,
+      "v19_opposed_mean_normals": 32,
+      "opposed_mean_normals": 0,
+      "nonmanifold_edges": 0,
+      "self_intersections": 0,
+      "cross_chart_triangles": 0,
+      "inner_curve": {
+        "samples": 189,
+        "v19_max_step_degrees": 0.4323254334801361,
+        "max_step_degrees": 0.4086628628663111
+      },
+      "guard": {
+        "frames": 552,
+        "intersections_with_lower_arc": 0
+      },
+      "seating": {
+        "seats_on_wings": 2,
+        "label_samples": 309,
+        "hidden": 0,
+        "max_gap_scene_units": 0.00018004700541496277
+      },
+      "profiles": {
+        "trigger_side": {
+          "samples": 227328,
+          "v19_full_covered": 60807,
+          "changed": 448,
+          "off_boundary": 74
+        },
+        "trigger_front": {
+          "samples": 132608,
+          "v19_full_covered": 67716,
+          "changed": 220,
+          "off_boundary": 144
+        },
+        "handle_top": {
+          "samples": 630784,
+          "v19_full_covered": 202982,
+          "changed": 232,
+          "off_boundary": 7
+        },
+        "handle_rear": {
+          "samples": 234624,
+          "v19_full_covered": 143849,
+          "changed": 596,
+          "off_boundary": 417
+        }
+      },
+      "triangles": 431957,
+      "first_frame": 0,
+      "last_frame": 551,
+      "max_matrix_error": 4.76837158203125e-07,
+      "compact": {
+        "vertices_checked": 21459,
+        "weights": [
+          0,
+          0.5,
+          1
+        ],
+        "max_position_error": 1.1920928955078125e-07
+      }
+    }
+  }
+}

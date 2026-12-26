@@ -1,6 +1,11 @@
 {
   "name": "csaw-cover-viewer",
   "private": true,
+  "scripts": {
+    "build:live": "esbuild src/live.mjs --bundle --minify --legal-comments=inline --charset=utf8 --outfile=live.js",
+    "test": "node --test tests/session.test.mjs",
+    "test:browser": "node tests/browser.cjs"
+  },
   "devDependencies": {
     "esbuild": "0.25.10",
     "three": "0.180.0"

@@ -5,3 +5,4 @@
 *.png binary
 *.mp4 binary
 viewer/compare.html -diff -text linguist-generated=true
+viewer/live.js -diff -text linguist-generated=true

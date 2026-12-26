@@ -1,0 +1,257 @@
+{
+  "blender": "5.3.1",
+  "objects": 839,
+  "unchanged_base_meshes": 667,
+  "unchanged_text": 48,
+  "unchanged_bezier_points": 12,
+  "adjusted_local_transforms": [
+    "Catch • lever",
+    "Catch • pivot",
+    "Release • grooves"
+  ],
+  "changed_material_slots": [
+    "Catch • fence",
+    "Catch • lever",
+    "Catch • pivot",
+    "Guard • lower arc",
+    "Release • grooves",
+    "Release • pad",
+    "Release • rear fence"
+  ],
+  "packed_png": [
+    "CarbonColor.png",
+    "CarbonFinish.png",
+    "CarbonNormal.png",
+    "CoatColor.png",
+    "CoatFinish.png",
+    "CoatNormal.png",
+    "ContourColor.png",
+    "ContourFinish.png",
+    "ContourNormal.png",
+    "Graphite.png",
+    "GripColor.png",
+    "GripNormal.png",
+    "GripRoughness.png",
+    "PatinaColor.png",
+    "PatinaFinish.png",
+    "PatinaNormal.png",
+    "Peen.png",
+    "ReliefColor.png",
+    "ReliefFinish.png",
+    "ReliefNormal.png",
+    "SandColor.png",
+    "SandFinish.png",
+    "SandNormal.png",
+    "Satin.png",
+    "SlateColor.png",
+    "SlateFinish.png",
+    "SlateNormal.png",
+    "TouchColor.png",
+    "TouchFinish.png",
+    "TouchNormal.png"
+  ],
+  "modules": 22,
+  "cuts": 13,
+  "frames": 552,
+  "max_matrix_error": 0.0,
+  "reimport": {
+    "CSAW_22.glb": {
+      "unchanged_meshes": 21,
+      "unchanged_primitives": 196,
+      "split_primitives": 4,
+      "retained_triangles_in_split_primitives": 21308,
+      "new_primitives": 1,
+      "checked_pieces": 7,
+      "v21_triangles": 5456,
+      "checked_triangles": 5336,
+      "zero_area": 0,
+      "opposed_mean_normals": 0,
+      "nonmanifold_edges": 0,
+      "self_intersections": 0,
+      "cross_chart_triangles": 0,
+      "pad": {
+        "raised_strokes": 8,
+        "vertices_projected_on_flat_pad": 448
+      },
+      "arc_samples_per_path": 253,
+      "v21_max_angle_degrees": {
+        "inner": 28.532134,
+        "outer": 26.503792
+      },
+      "max_angle_degrees": {
+        "inner": 1.385383,
+        "outer": 1.329219
+      },
+      "guard": {
+        "frames": 552,
+        "intersections_with_lower_arc": 0
+      },
+      "contact_frames": {
+        "Catch • lever": {
+          "against": "12_Bolt catch",
+          "v21": 552,
+          "v22": 0
+        },
+        "Catch • pivot": {
+          "against": "12_Bolt catch",
+          "v21": 552,
+          "v22": 0
+        },
+        "Catch • fence": {
+          "against": "12_Bolt catch",
+          "v21": 552,
+          "v22": 0
+        },
+        "Guard • lower arc": {
+          "against": "04_Magazine",
+          "v21": 516,
+          "v22": 516
+        },
+        "Release • pad": {
+          "against": "04_Magazine",
+          "v21": 0,
+          "v22": 0
+        },
+        "Release • grooves": {
+          "against": "04_Magazine",
+          "v21": 0,
+          "v22": 0
+        }
+      },
+      "profiles": {
+        "pad": {
+          "samples": 266240,
+          "v21_full_covered": 129892,
+          "changed": 0
+        },
+        "lever": {
+          "samples": 294912,
+          "v21_full_covered": 81242,
+          "changed": 65296
+        },
+        "guard_side": {
+          "samples": 352000,
+          "v21_full_covered": 97376,
+          "changed": 749
+        },
+        "guard_bottom": {
+          "samples": 310000,
+          "v21_full_covered": 192624,
+          "changed": 56
+        }
+      },
+      "triangles": 784454,
+      "first_frame": 0,
+      "last_frame": 551,
+      "max_matrix_error": 4.76837158203125e-07,
+      "compact": {
+        "vertices_checked": 41729,
+        "weights": [
+          0,
+          0.5,
+          1
+        ],
+        "max_position_error": 1.1920928955078125e-07
+      }
+    },
+    "CSAW_22_Lite.glb": {
+      "unchanged_meshes": 21,
+      "unchanged_primitives": 196,
+      "split_primitives": 4,
+      "retained_triangles_in_split_primitives": 17184,
+      "new_primitives": 1,
+      "checked_pieces": 7,
+      "v21_triangles": 3492,
+      "checked_triangles": 1750,
+      "zero_area": 0,
+      "opposed_mean_normals": 0,
+      "nonmanifold_edges": 0,
+      "self_intersections": 0,
+      "cross_chart_triangles": 0,
+      "pad": {
+        "raised_strokes": 8,
+        "vertices_projected_on_flat_pad": 96
+      },
+      "arc_samples_per_path": 253,
+      "v21_max_angle_degrees": {
+        "inner": 28.532134,
+        "outer": 26.503792
+      },
+      "max_angle_degrees": {
+        "inner": 1.438647,
+        "outer": 1.192717
+      },
+      "guard": {
+        "frames": 552,
+        "intersections_with_lower_arc": 0
+      },
+      "contact_frames": {
+        "Catch • lever": {
+          "against": "12_Bolt catch",
+          "v21": 552,
+          "v22": 0
+        },
+        "Catch • pivot": {
+          "against": "12_Bolt catch",
+          "v21": 552,
+          "v22": 0
+        },
+        "Catch • fence": {
+          "against": "12_Bolt catch",
+          "v21": 552,
+          "v22": 0
+        },
+        "Guard • lower arc": {
+          "against": "04_Magazine",
+          "v21": 516,
+          "v22": 516
+        },
+        "Release • pad": {
+          "against": "04_Magazine",
+          "v21": 0,
+          "v22": 0
+        },
+        "Release • grooves": {
+          "against": "04_Magazine",
+          "v21": 0,
+          "v22": 0
+        }
+      },
+      "profiles": {
+        "pad": {
+          "samples": 266240,
+          "v21_full_covered": 129892,
+          "changed": 2768
+        },
+        "lever": {
+          "samples": 294912,
+          "v21_full_covered": 81242,
+          "changed": 65224
+        },
+        "guard_side": {
+          "samples": 352000,
+          "v21_full_covered": 97376,
+          "changed": 829
+        },
+        "guard_bottom": {
+          "samples": 310000,
+          "v21_full_covered": 192624,
+          "changed": 112
+        }
+      },
+      "triangles": 430103,
+      "first_frame": 0,
+      "last_frame": 551,
+      "max_matrix_error": 4.76837158203125e-07,
+      "compact": {
+        "vertices_checked": 21459,
+        "weights": [
+          0,
+          0.5,
+          1
+        ],
+        "max_position_error": 1.1920928955078125e-07
+      }
+    }
+  }
+}
